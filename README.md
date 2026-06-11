@@ -340,5 +340,5 @@ I did not use a template, CSS framework, JavaScript library, stock photograph, o
 * [ ] Link project cards to individual repositories when available
 * [ ] Test the complete keyboard tab order one final time
 * [x] Push the files to GitHub
-* [ ] Enable GitHub Pages and test the live website
-* [ ] Submit the repository and website links to Brightspace
+* [x] Enable GitHub Pages and test the live website
+* [x] Submit the repository and website links to Brightspace
