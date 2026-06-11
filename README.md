@@ -339,6 +339,6 @@ I did not use a template, CSS framework, JavaScript library, stock photograph, o
 * [x] Test navigation, filters, theme, resume, and contact form
 * [ ] Link project cards to individual repositories when available
 * [ ] Test the complete keyboard tab order one final time
-* [ ] Push the files to GitHub
+* [x] Push the files to GitHub
 * [ ] Enable GitHub Pages and test the live website
 * [ ] Submit the repository and website links to Brightspace
